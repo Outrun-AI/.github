@@ -1,6 +1,6 @@
 # Outrun
 
-Outrun is a platform for AI agents and workflows that work across chat, email and the systems your business already uses.
+**AI that gets it done.** Agents and workflows that work across chat, email and the systems you already use.
 
 [getoutrun.com](https://getoutrun.com) · [Documentation](https://getoutrun.com/docs/) · [contact@getoutrun.com](mailto:contact@getoutrun.com)
 
